@@ -1,0 +1,3 @@
+# AWS Credentials — choose one approach:
+# Option A: Named profile (recommended for local dev)
+AWS_PROFILE=DEV

@@ -1,0 +1,20 @@
+{
+  "name": "claude-aws-api-proxy",
+  "version": "1.0.0",
+  "description": "Local proxy that translates Anthropic Messages API requests to AWS Bedrock Qwen calls",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.600.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "uuid": "^11.1.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
